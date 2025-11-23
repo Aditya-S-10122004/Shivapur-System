@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart Campus System",
+  "description": "A modern web application for students to manage their campus activities, including gym, mess, and sports subscriptions, all within a centralized dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
